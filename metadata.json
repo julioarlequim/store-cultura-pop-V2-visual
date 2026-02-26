@@ -1,0 +1,8 @@
+{
+  "name": "Arlequim Store - Homologada V3 Cultura Pop",
+  "description": "Uma interface desktop de alta performance inspirada no macOS, hub de Cloud Gaming, Educação Digital e IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
